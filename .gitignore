@@ -1,0 +1,11 @@
+
+venv/
+
+
+dataset/
+
+__pycache__/
+*.pyc
+
+
+hand_gesture_model.h5
